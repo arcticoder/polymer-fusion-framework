@@ -40,4 +40,4 @@ python compile_latex_writeup.py
 
 ## Licence
 
-See [LICENSE](LICENSE).
+No LICENSE file is included in this repository yet, so no licence terms are currently stated.
